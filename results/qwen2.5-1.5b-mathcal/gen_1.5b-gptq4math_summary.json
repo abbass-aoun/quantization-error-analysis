@@ -1,0 +1,27 @@
+{
+ "model": "gptq4math",
+ "size": "1.5b",
+ "path": "/kaggle/input/notebooks/abbassaounkaggle/02-quantize-1-5b-math/qwen2.5-1.5b-gptq4-g128-math-act",
+ "gsm8k": {
+  "n": 1319,
+  "accuracy": 0.7240333586050038,
+  "boxed": 1308,
+  "hit_limit": 7
+ },
+ "triviaqa": {
+  "n": 17944,
+  "accuracy_contains": 0.29140659830584037,
+  "accuracy_em": 0.2518947837717343
+ },
+ "settings": {
+  "max_new_gsm": 1024,
+  "max_new_tqa": 32,
+  "decoding": "greedy, repetition_penalty=1.0",
+  "dtype": "float16"
+ },
+ "versions": {
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "datasets": "4.8.5"
+ }
+}

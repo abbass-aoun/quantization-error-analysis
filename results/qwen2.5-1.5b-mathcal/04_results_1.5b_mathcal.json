@@ -1,0 +1,87 @@
+{
+ "judge": {
+  "triviaqa": "gemini:gemini-3.5-flash-lite",
+  "gsm8k": "groq:openai/gpt-oss-120b"
+ },
+ "tasks": [
+  "triviaqa",
+  "gsm8k"
+ ],
+ "kappa": {},
+ "rq2": {
+  "triviaqa": {
+   "counts": {
+    "degeneration": {
+     "gptq4math": 3
+    },
+    "near_miss": {
+     "gptq4math": 463
+    },
+    "no_answer": {
+     "gptq4math": 5
+    },
+    "scoring_issue": {
+     "gptq4math": 73
+    },
+    "unrelated": {
+     "gptq4math": 384
+    }
+   },
+   "percent": {
+    "degeneration": {
+     "gptq4math": 0.3
+    },
+    "near_miss": {
+     "gptq4math": 49.9
+    },
+    "no_answer": {
+     "gptq4math": 0.5
+    },
+    "scoring_issue": {
+     "gptq4math": 7.9
+    },
+    "unrelated": {
+     "gptq4math": 41.4
+    }
+   },
+   "missing": 0
+  },
+  "gsm8k": {
+   "counts": {
+    "conceptual": {
+     "gptq4math": 98
+    },
+    "degeneration": {
+     "gptq4math": 3
+    },
+    "execution": {
+     "gptq4math": 17
+    },
+    "method": {
+     "gptq4math": 8
+    },
+    "reasoning": {
+     "gptq4math": 3
+    }
+   },
+   "percent": {
+    "conceptual": {
+     "gptq4math": 76.0
+    },
+    "degeneration": {
+     "gptq4math": 2.3
+    },
+    "execution": {
+     "gptq4math": 13.2
+    },
+    "method": {
+     "gptq4math": 6.2
+    },
+    "reasoning": {
+     "gptq4math": 2.3
+    }
+   },
+   "missing": 0
+  }
+ }
+}

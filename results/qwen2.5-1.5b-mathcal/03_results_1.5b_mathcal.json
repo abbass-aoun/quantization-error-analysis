@@ -1,0 +1,363 @@
+{
+ "accuracy": {
+  "fp16_gsm8k": {
+   "acc": 0.755117513267627,
+   "ci95": [
+    0.730098559514784,
+    0.7778620166793025
+   ],
+   "n": 1319
+  },
+  "rtn4_gsm8k": {
+   "acc": 0.6573161485974223,
+   "ci95": [
+    0.6307808946171342,
+    0.6823351023502654
+   ],
+   "n": 1319
+  },
+  "gptq4_gsm8k": {
+   "acc": 0.6603487490523123,
+   "ci95": [
+    0.6353297952994693,
+    0.686125852918878
+   ],
+   "n": 1319
+  },
+  "gptq4math_gsm8k": {
+   "acc": 0.7240333586050038,
+   "ci95": [
+    0.7005307050796058,
+    0.7482941622441244
+   ],
+   "n": 1319
+  },
+  "fp16_triviaqa": {
+   "acc": 0.3422690763052209,
+   "ci95": [
+    0.33323293172690766,
+    0.35200803212851406
+   ],
+   "n": 9960
+  },
+  "rtn4_triviaqa": {
+   "acc": 0.293574297188755,
+   "ci95": [
+    0.28453815261044174,
+    0.3025100401606426
+   ],
+   "n": 9960
+  },
+  "gptq4_triviaqa": {
+   "acc": 0.31937751004016063,
+   "ci95": [
+    0.30983935742971885,
+    0.3285165662650602
+   ],
+   "n": 9960
+  },
+  "gptq4math_triviaqa": {
+   "acc": 0.2827309236947791,
+   "ci95": [
+    0.27459839357429716,
+    0.29156626506024097
+   ],
+   "n": 9960
+  }
+ },
+ "flips": {
+  "rtn4_gsm8k": {
+   "harmful": 198,
+   "repair": 69,
+   "stable_right": 798,
+   "stable_wrong": 254,
+   "flip_rate": 0.20242608036391205,
+   "harmful_rate_of_fp16_right": 0.19879518072289157,
+   "net_change": -0.0978013646702047,
+   "mcnemar_p": 1.296257432886262e-15
+  },
+  "gptq4_gsm8k": {
+   "harmful": 199,
+   "repair": 74,
+   "stable_right": 797,
+   "stable_wrong": 249,
+   "flip_rate": 0.20697498104624715,
+   "harmful_rate_of_fp16_right": 0.19979919678714858,
+   "net_change": -0.09476876421531463,
+   "mcnemar_p": 2.1367605599169412e-14
+  },
+  "gptq4math_gsm8k": {
+   "harmful": 129,
+   "repair": 88,
+   "stable_right": 867,
+   "stable_wrong": 235,
+   "flip_rate": 0.1645185746777862,
+   "harmful_rate_of_fp16_right": 0.12951807228915663,
+   "net_change": -0.0310841546626232,
+   "mcnemar_p": 0.006486800360259105
+  },
+  "rtn4_triviaqa": {
+   "harmful": 885,
+   "repair": 400,
+   "stable_right": 2524,
+   "stable_wrong": 6151,
+   "flip_rate": 0.1290160642570281,
+   "harmful_rate_of_fp16_right": 0.259606922851276,
+   "net_change": -0.048694779116465865,
+   "mcnemar_p": 1.547803956921425e-42
+  },
+  "gptq4_triviaqa": {
+   "harmful": 752,
+   "repair": 524,
+   "stable_right": 2657,
+   "stable_wrong": 6027,
+   "flip_rate": 0.12811244979919678,
+   "harmful_rate_of_fp16_right": 0.2205925491346436,
+   "net_change": -0.02289156626506024,
+   "mcnemar_p": 1.8741494401332165e-10
+  },
+  "gptq4math_triviaqa": {
+   "harmful": 928,
+   "repair": 335,
+   "stable_right": 2481,
+   "stable_wrong": 6216,
+   "flip_rate": 0.12680722891566265,
+   "harmful_rate_of_fp16_right": 0.27222059254913467,
+   "net_change": -0.05953815261044177,
+   "mcnemar_p": 9.929233320664908e-65
+  }
+ },
+ "head_to_head": {
+  "rtn4_vs_gptq4_gsm8k": {
+   "broken_by_both": 95,
+   "only_rtn4": 103,
+   "only_gptq4": 104,
+   "overlap_jaccard": 0.31456953642384106,
+   "mcnemar_p": 1.0
+  },
+  "rtn4_vs_gptq4math_gsm8k": {
+   "broken_by_both": 67,
+   "only_rtn4": 131,
+   "only_gptq4math": 62,
+   "overlap_jaccard": 0.25769230769230766,
+   "mcnemar_p": 7.591204866484804e-07
+  },
+  "gptq4_vs_gptq4math_gsm8k": {
+   "broken_by_both": 52,
+   "only_gptq4": 147,
+   "only_gptq4math": 77,
+   "overlap_jaccard": 0.18840579710144928,
+   "mcnemar_p": 3.3802792972949515e-06
+  },
+  "rtn4_vs_gptq4_triviaqa": {
+   "broken_by_both": 424,
+   "only_rtn4": 461,
+   "only_gptq4": 328,
+   "overlap_jaccard": 0.34954657873042044,
+   "mcnemar_p": 2.478427591407392e-06
+  },
+  "rtn4_vs_gptq4math_triviaqa": {
+   "broken_by_both": 483,
+   "only_rtn4": 402,
+   "only_gptq4math": 445,
+   "overlap_jaccard": 0.3631578947368421,
+   "mcnemar_p": 0.14893858774290736
+  },
+  "gptq4_vs_gptq4math_triviaqa": {
+   "broken_by_both": 413,
+   "only_gptq4": 339,
+   "only_gptq4math": 515,
+   "overlap_jaccard": 0.3259668508287293,
+   "mcnemar_p": 1.865987927214676e-09
+  }
+ },
+ "auroc": {
+  "rtn4_gsm8k_mean_logprob": {
+   "auroc": 0.647958279537227,
+   "ci95": [
+    0.6045380851639451,
+    0.6923852847855161
+   ],
+   "n": 996,
+   "flips": 198
+  },
+  "rtn4_gsm8k_min_logprob": {
+   "auroc": 0.6735019366598315,
+   "ci95": [
+    0.6303441304756164,
+    0.713195839630767
+   ],
+   "n": 996,
+   "flips": 198
+  },
+  "gptq4_gsm8k_mean_logprob": {
+   "auroc": 0.6266905417930304,
+   "ci95": [
+    0.5812539798089099,
+    0.672000777158747
+   ],
+   "n": 996,
+   "flips": 199
+  },
+  "gptq4_gsm8k_min_logprob": {
+   "auroc": 0.6593002654426461,
+   "ci95": [
+    0.6180461091513504,
+    0.699423519502723
+   ],
+   "n": 996,
+   "flips": 199
+  },
+  "gptq4math_gsm8k_mean_logprob": {
+   "auroc": 0.658047441502821,
+   "ci95": [
+    0.6075512337710616,
+    0.707954999415002
+   ],
+   "n": 996,
+   "flips": 129
+  },
+  "gptq4math_gsm8k_min_logprob": {
+   "auroc": 0.6973704210366318,
+   "ci95": [
+    0.6480636530016918,
+    0.7422920202498318
+   ],
+   "n": 996,
+   "flips": 129
+  },
+  "rtn4_triviaqa_mean_logprob": {
+   "auroc": 0.7136184157511618,
+   "ci95": [
+    0.6949711242728801,
+    0.7327774968366095
+   ],
+   "n": 3409,
+   "flips": 885
+  },
+  "rtn4_triviaqa_min_logprob": {
+   "auroc": 0.7407876476223731,
+   "ci95": [
+    0.7217316454952625,
+    0.760113257989194
+   ],
+   "n": 3409,
+   "flips": 885
+  },
+  "gptq4_triviaqa_mean_logprob": {
+   "auroc": 0.7177382706459853,
+   "ci95": [
+    0.6979354679617353,
+    0.737044651609275
+   ],
+   "n": 3409,
+   "flips": 752
+  },
+  "gptq4_triviaqa_min_logprob": {
+   "auroc": 0.7330586007255022,
+   "ci95": [
+    0.7128972786317684,
+    0.7528113759726908
+   ],
+   "n": 3409,
+   "flips": 752
+  },
+  "gptq4math_triviaqa_mean_logprob": {
+   "auroc": 0.7170547888087396,
+   "ci95": [
+    0.6985536083221174,
+    0.7348728117894008
+   ],
+   "n": 3409,
+   "flips": 928
+  },
+  "gptq4math_triviaqa_min_logprob": {
+   "auroc": 0.7521401878413877,
+   "ci95": [
+    0.7347334414247558,
+    0.7692360880539594
+   ],
+   "n": 3409,
+   "flips": 928
+  }
+ },
+ "length": {
+  "rtn4_gsm8k": {
+   "median_fp16": 288.0,
+   "median_quant": 294.0,
+   "mean_ratio": 1.0300367822884142,
+   "hit_limit_fp16": 5,
+   "hit_limit_quant": 12
+  },
+  "gptq4_gsm8k": {
+   "median_fp16": 288.0,
+   "median_quant": 269.0,
+   "mean_ratio": 0.9493210675627289,
+   "hit_limit_fp16": 5,
+   "hit_limit_quant": 16
+  },
+  "gptq4math_gsm8k": {
+   "median_fp16": 288.0,
+   "median_quant": 276.0,
+   "mean_ratio": 0.9568578060328963,
+   "hit_limit_fp16": 5,
+   "hit_limit_quant": 7
+  },
+  "rtn4_triviaqa": {
+   "median_fp16": 4.0,
+   "median_quant": 4.0,
+   "mean_ratio": 1.2378930320745773,
+   "hit_limit_fp16": 10,
+   "hit_limit_quant": 57
+  },
+  "gptq4_triviaqa": {
+   "median_fp16": 4.0,
+   "median_quant": 5.0,
+   "mean_ratio": 1.4707694738505293,
+   "hit_limit_fp16": 10,
+   "hit_limit_quant": 104
+  },
+  "gptq4math_triviaqa": {
+   "median_fp16": 4.0,
+   "median_quant": 4.0,
+   "mean_ratio": 0.9926331173961132,
+   "hit_limit_fp16": 10,
+   "hit_limit_quant": 21
+  }
+ },
+ "rule_labels": {
+  "gptq4_gsm8k": {
+   "judge": 190,
+   "degeneration": 9
+  },
+  "gptq4math_gsm8k": {
+   "judge": 126,
+   "degeneration": 3
+  },
+  "rtn4_gsm8k": {
+   "judge": 194,
+   "degeneration": 4
+  },
+  "gptq4_triviaqa": {
+   "judge": 749,
+   "no_answer": 2,
+   "degeneration": 1
+  },
+  "gptq4math_triviaqa": {
+   "judge": 926,
+   "degeneration": 1,
+   "no_answer": 1
+  },
+  "rtn4_triviaqa": {
+   "judge": 879,
+   "degeneration": 3,
+   "no_answer": 3
+  }
+ },
+ "models": [
+  "fp16",
+  "rtn4",
+  "gptq4",
+  "gptq4math"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "fp16_wiki": 9.649341660876333,
+ "fp16_c4": 15.646550117299638,
+ "gptq4math_quant_s": 759.8646378517151,
+ "gptq4math_wiki": 10.42095535441219,
+ "gptq4math_c4": 16.731577146528707,
+ "settings": {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "bits": 4,
+  "group": 128,
+  "sym": false,
+  "calib": "GSM8K train (question + solution)",
+  "nsamples": 128,
+  "seqlen": 2048,
+  "seed": 0,
+  "damp": 0.01,
+  "act_order": true,
+  "static_groups": true
+ }
+}
